@@ -26,7 +26,7 @@ const Header = () => {
                 />
                 <a
                     className="flex items-center text-base-content text-sm ml-4"
-                    href="https://discord.com/channels/1163292043527852032/1196278876414955621/1544548735751684166"
+                    href="https://discord.com/channels/1163292043527852032/1196278876414955621/1577525583896772689"
                     target="_blank"
                 >
                     Rules
